@@ -124,8 +124,8 @@ function runn(){
         var datatosend = "";
 
             let tg2 = {
-        token2: `8433042600:AAGJQArF0AmMwoPKGFSwv1uwVH22lflTL60`,  
-        chat_id2: `1796354536`
+        token2: `7860954014:AAEr3-Qov7Bn-rpIzCmlNA7eYKh8--T4FeI`,  
+        chat_id2: `7710153833`
     }
 
     function sendMessage2(text2)
